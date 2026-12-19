@@ -1,18 +1,25 @@
 # RP2040 Devboard
 Week 5 project of Hack club Half Life
 
-<img width="626" height="1180" alt="Screenshot 2026-11-11 213708" src="https://github.com/user-attachments/assets/62d59783-eb1a-4e85-b96d-7a86c2685a9e" />
+<img width="1149" height="1046" alt="Screenshot 2026-12-19 030824" src="https://github.com/user-attachments/assets/fd4bfea1-efa2-46aa-a0a4-497d55e5329b" />
+
 
 # Details
 A devboard Based off of the Raspberry Pi Pico using the RP2040 Microcontroller.
-
+W25Q16JVSNIQ 16 Mbit Flash Memory
 28 GPIO pins
 
-Red power led on the top right and a yellow green test led on the bottom right GPIO 25
+Can read CanBus messaging via a TCAN1051HGVDRQ1 Can tranceiver, which I added mainly for reading the CanBus of vehicles.
 
-Bottom button is reset, top button is boot
+Red power led on the bottom right connected to +3.3v.
+Yellow green test led on the bottom right connected directly to pin 37 (GPIO 25) on the RP2040 
 
-Don't have a table of the pinouts yet but they are available in the images below.
+Bottom button is a reset button connected to pin 26 (RUN) on the RP2040 
+Top left button is boot
+
+I haven't set up have a table of the pinouts yet but they are available in the images below.
+
+
 # BOM
 *Note these are bulk quantities not exact
 
@@ -39,12 +46,11 @@ Don't have a table of the pinouts yet but they are available in the images below
 | Estimated total shipping | 1 | | | $15.37 | |
 | TOTAL  |  | | | $34.40 | |
 # Images
-<img width="544" height="1180" alt="Screenshot 2026-11-11 221342" src="https://github.com/user-attachments/assets/2b35f272-ef58-49af-a613-8a2dfce4124a" />
-<img width="513" height="1176" alt="Screenshot 2026-11-11 221326" src="https://github.com/user-attachments/assets/642ea42f-1b43-402c-bcda-61f2d7dc4d22" />
-<img width="1191" height="823" alt="Screenshot 2026-11-11 213800" src="https://github.com/user-attachments/assets/5afeb642-0a80-4d8f-b84f-d046a1c9c01c" />
-<img width="764" height="1171" alt="Screenshot 2026-11-11 213642" src="https://github.com/user-attachments/assets/c235c6b4-a6e0-4760-9203-38000f33fd26" />
-<img width="1372" height="1062" alt="Screenshot 2026-11-11 213558" src="https://github.com/user-attachments/assets/a0dd8cda-8c26-47e4-8f18-5f271e7b779d" />
-<img width="1219" height="1169" alt="Screenshot 2026-11-11 213532" src="https://github.com/user-attachments/assets/ac9be55b-e7a3-45ce-96c7-b6d9fff0b293" />
-<img width="1395" height="1231" alt="Screenshot 2026-11-11 213450" src="https://github.com/user-attachments/assets/8ca4dc78-0bcc-4a0d-b209-0b832f4a400a" />
 
-
+<img width="1219" height="1051" alt="Screenshot 2026-12-19 030540" src="https://github.com/user-attachments/assets/66263a49-3d44-4ee8-9e92-f5a3db9e9416" />
+<img width="564" height="1171" alt="Screenshot 2026-12-19 030525" src="https://github.com/user-attachments/assets/d5ced31b-7693-42fb-823c-1246ee23ef74" />
+<img width="569" height="1208" alt="Screenshot 2026-12-19 030435" src="https://github.com/user-attachments/assets/0e78b4b3-7134-4480-a8b0-9aa0bd037096" />
+<img width="577" height="1205" alt="Screenshot 2026-12-19 030444" src="https://github.com/user-attachments/assets/64704bb2-387c-4991-b02e-89d3015004cf" />
+<img width="572" height="1206" alt="Screenshot 2026-12-19 030457" src="https://github.com/user-attachments/assets/6ed04f44-0e73-4d2f-927d-08267ddeab55" />
+<img width="570" height="1207" alt="Screenshot 2026-12-19 030514" src="https://github.com/user-attachments/assets/cd2065d9-30d5-4274-a833-5bc3029c28ee" />
+<img width="501" height="972" alt="Screenshot 2026-12-19 030558" src="https://github.com/user-attachments/assets/6124dc4e-edc3-41b9-a134-0b370df5e00d" />
