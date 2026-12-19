@@ -5,17 +5,25 @@ Week 5 project of Hack club Half Life
 
 
 # Details
-A devboard Based off of the Raspberry Pi Pico using the RP2040 Microcontroller.
+A 30x63mm devboard Based off of the Raspberry Pi Pico using the RP2040 Microcontroller.
+
 W25Q16JVSNIQ 16 Mbit Flash Memory
+
 28 GPIO pins
+
 
 Can read CanBus messaging via a TCAN1051HGVDRQ1 Can tranceiver, which I added mainly for reading the CanBus of vehicles.
 
+
 Red power led on the bottom right connected to +3.3v.
+
 Yellow green test led on the bottom right connected directly to pin 37 (GPIO 25) on the RP2040 
 
+
 Bottom button is a reset button connected to pin 26 (RUN) on the RP2040 
+
 Top left button is boot
+
 
 I haven't set up have a table of the pinouts yet but they are available in the images below.
 
