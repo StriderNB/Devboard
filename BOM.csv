@@ -1,25 +1,2 @@
-Item,Reference,Value,Qty,Cost/item,Total Cost,Footprint,link
-Raspberry Pi RP2040 microcontroller,U1,RP2040,1,0.9500,0.9500,QFN-56-EP (7×7 mm),https://www.lcsc.com/product-detail/C2040.html
-Microchip MCP1700T-3302E/TT LDO,U2,"3.3 V, 250 mA",1,0.4500,0.4500,SOT-23 (HS),https://www.lcsc.com/product-detail/C39051.html
-Winbond W25Q16JVSNIQ QSPI flash,U4,16 Mbit (2 MB),1,1.2500,1.2500,SOIC-8 (150 mil),https://www.lcsc.com/product-detail/C2456211.html
-NXP TJA1051T/3/1J CAN transceiver,U5,"5 V VCC, 3.3 V VIO",1,0.8500,0.8500,SOIC-8 (150 mil),https://www.lcsc.com/product-detail/C38695.html
-TI ESD2CAN24DBZRQ1 TVS diode,CR1,"24 V, dual-channel CAN ESD",1,0.4000,0.4000,SOT-23 (HS),https://www.lcsc.com/product-detail/C5736151.html
-Murata GRM21BR71E104KA01L MLCC,"C2, C3, C4, C5, C6, C7, C8, C9, C11, C12, C17, C18, C19, C20","100 nF, 25 V, X7R",14,0.0300,0.4200,0805 (HS),https://www.lcsc.com/product-detail/C86041.html
-Murata GRM21BR71H105KA12L MLCC,"C1, C10","1 µF, 50 V, X7R",2,0.0600,0.1200,0805 (HS),https://www.lcsc.com/product-detail/C77083.html
-Murata GRM21BR71C225KA12L MLCC,C13,"2.2 µF, 16 V, X7R",1,0.0600,0.0600,0805 (HS),https://www.lcsc.com/product-detail/C108378.html
-Samsung CL21B106KOQNNNE MLCC,C14,"10 µF, 16 V, X7R",1,0.1000,0.1000,0805 (HS),https://www.lcsc.com/product-detail/C95841.html
-Murata GRM21BR71C475KA73L MLCC,C21,"4.7 µF, 16 V, X7R",1,0.0800,0.0800,0805 (HS),https://www.lcsc.com/product-detail/C86040.html
-Yageo CC0805JRNPO9BN330 MLCC,"C15, C16","33 pF, 50 V, C0G, 5%",2,0.0071,0.0142,0805 (HS),https://www.lcsc.com/product-detail/C107115.html
-Yageo RC0805FR-075K1L resistor,"R1, R2","5.1 kΩ, 1%, 1/8 W",2,0.0100,0.0200,0805 (HS),https://www.lcsc.com/product-detail/C84375.html
-Yageo RC0805FR-0727RL resistor,"R3, R4","27 Ω, 1%, 1/8 W",2,0.0100,0.0200,0805 (HS),https://www.lcsc.com/product-detail/C163408.html
-Yageo RC0805FR-071KL resistor,"R5, R6, R9, R10","1 kΩ, 1%, 1/8 W",4,0.0100,0.0400,0805 (HS),https://www.lcsc.com/product-detail/C95781.html
-Yageo RC0805FR-0710KL resistor,"R7, R8","10 kΩ, 1%, 1/8 W",2,0.0100,0.0200,0805 (HS),https://www.lcsc.com/product-detail/C84376.html
-YXC X322512MSB4SI crystal,Y1,"12 MHz, 20 pF load",1,0.0958,0.0958,3225-4P,https://www.lcsc.com/product-detail/C9002.html
-HRO TYPE-C-31-M-12 receptacle,J1,"USB-C, USB 2.0",1,0.3000,0.3000,USB-C HRO M-12,https://www.lcsc.com/product-detail/C165948.html
-Alps Alpine SKRKAEE020 tactile switch,"SW1, SW2","SPST-NO, momentary",2,0.3000,0.6000,SMD SKRK,https://www.lcsc.com/product-detail/C115357.html
-Lite-On LTST-C170KRKT LED,D1,Red,1,0.0500,0.0500,0805 (HS),https://www.lcsc.com/product-detail/C94868.html
-Lite-On LTST-C170KGKT LED,D2,Green,1,0.0500,0.0500,0805 (HS),https://www.lcsc.com/product-detail/C98221.html
-BOOMELE 2.54-1*20P male header,"J2, J3","1×20, 2.54 mm",2,0.1500,0.3000,1×20 P2.54 THT,https://www.lcsc.com/product-detail/C50981.html
-BOOMELE 2.54-1*3P male header,J4,"1×3, 2.54 mm",1,0.0500,0.0500,1×3 P2.54 THT,https://www.lcsc.com/product-detail/C49257.html
-Phoenix Contact 1715734 screw terminal,J5,"1×3, 5.08 mm",1,2.0000,2.0000,1×3 P5.08 THT,https://www.lcsc.com/product-detail/C480520.html
+Item,Qty,Supplier,Cost/item,Total Cost,link
 Estimated total shipping,1,,,$16.62,
