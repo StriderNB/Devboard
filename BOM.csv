@@ -1,4 +1,3 @@
-
 Item,Reference,Value,Qty,Cost/item,Total Cost,Footprint,link
 Raspberry Pi RP2040 microcontroller,U1,RP2040,1,0.9500,0.9500,QFN-56-EP (7×7 mm),https://www.lcsc.com/product-detail/C2040.html
 Microchip MCP1700T-3302E/TT LDO,U2,"3.3 V, 250 mA",1,0.4500,0.4500,SOT-23 (HS),https://www.lcsc.com/product-detail/C39051.html
