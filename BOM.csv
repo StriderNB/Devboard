@@ -1,6 +1,6 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 RP2040,1,LCSC,$1.09,$1.09,https://www.lcsc.com/product-detail/C2040.html
-MCP1700T-3302E/TT,1,https://www.lcsc.com/product-detail/C39051.html,$0.00,$0.00,
+MCP1700T-3302E/TT,1,LCSC,$0.45,$0.45,https://www.lcsc.com/product-detail/C39051.html
 W25Q16JVSNIQ,1,https://www.lcsc.com/product-detail/C2456211.html,$0.00,$0.00,
 TJA1051T/3/1J,1,https://www.lcsc.com/product-detail/C38695.html,$0.00,$0.00,
 ESD2CAN24DBZRQ1,1,https://www.lcsc.com/product-detail/C5736151.html,$0.00,$0.00,
