@@ -31,25 +31,32 @@ I haven't set up have a table of the pinouts yet but they are available in the i
 # BOM
 *Note these are bulk quantities not exact
 
-| Item | Qty | Supplier | Cost/item | Total Cost | Link |
-| :--- | :---: | :--- | :---: | :---: | :--- |
-| 1uF capacitor | 50 | LCSC | $0.01 | $0.50 | [Link](https://www.lcsc.com/product-detail/C29266.html?spm=wm.gwc.xh.0.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 0.1uF capacitor | 100 | LCSC | $0.0032 | $0.32 | [Link](https://www.lcsc.com/product-detail/C1525.html?spm=wm.gwc.xh.1.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 10uF capacitor | 20 | LCSC | $0.0205 | $0.41 | [Link](https://www.lcsc.com/product-detail/C19702.html?spm=wm.gwc.xh.2.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 33pF capacitor | 100 | LCSC | $0.002 | $0.2 | [Link](https://www.lcsc.com/product-detail/C107005.html?spm=wm.gwc.xh.3.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| USB-C Receptacle 12PIN | 5 | LCSC | $0.1736 | $0.87 | [Link](https://www.lcsc.com/product-detail/C165948.html?spm=wm.gwc.xh.11.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| Conn_01x20 | 5 | LCSC | $0.0856 | $0.43 | [Link](https://www.lcsc.com/product-detail/C42431804.html?spm=wm.gwc.xh.4.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 5.1k resistor | 100 | LCSC | $0.0011 | $0.11 | [Link](https://www.lcsc.com/product-detail/C2906874.html?spm=wm.gwc.xh.6.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 27 ohm resistor | 100 | LCSC | $0.0013 | $0.13 | [Link](https://www.lcsc.com/product-detail/C25100.html?spm=wm.gwc.xh.7.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 1k resistor | 100 | LCSC | $0.0026 | $0.26 | [Link](https://www.lcsc.com/product-detail/C106235.html?spm=wm.gwc.xh.5.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 10k resistor| 100 | LCSC | $0.0017 | $0.17 | [Link](https://www.lcsc.com/product-detail/C60490.html?spm=wm.gwc.xh.8.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| SPST switch | 20 | LCSC | $0.0507 | $1.01 | [Link](https://www.lcsc.com/product-detail/C720477.html?spm=wm.gwc.xh.9.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| RP2040 Microcontroller | 3 | LCSC | $1.0969 | $3.29 | [Link](https://www.lcsc.com/product-detail/C2040.html?spm=wm.gwc.xh.10.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| MCP1700x-330xxTT voltage LDO | 10 | LCSC | $0.0759 | $0.76 | [Link](https://www.lcsc.com/product-detail/C42417262.html?spm=wm.gwc.xh.14.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| W25Q16JVUXIQ Flash memory | 4 | LCSC | $1.5912 | $6.36 | [Link](https://www.lcsc.com/product-detail/C2843335.html?spm=wm.gwc.xh.13.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| 12mhz X322512MSB4SI crystal ocillator | 5 | LCSC | $0.917 | $0.48 | [Link](https://www.lcsc.com/product-detail/C9002.html?spm=wm.gwc.xh.12.cbm___wm.fly.ssl.gwc&lcsc_vid=TgdYAQdQRwdeUABeRQdeVFRSEgJdX1VWFFVZUVEFRAMxVlNfQ1BXVlNRT1NZXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| Red Led | 100 | LCSC | $0.59 | $0.0059 | [Link](https://www.lcsc.com/product-detail/C19171390.html?spm=wm.gwc.xh.15.cbm___wm.sxq.ssl.gwc&lcsc_vid=FQdbAlNQRVZfUl1RQ1UKUVUFE1cKU1QAQVAMBVMAR1UxVlNfQ1VdU1dRRFhdUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
-| Yellow Green Led | 20 | LCSC | $0.0186 | $0.37 | [Link](https://www.lcsc.com/product-detail/C125094.html?spm=wm.gwc.xh.16.cbm___wm.sxq.ssl.gwc&lcsc_vid=FQdbAlNQRVZfUl1RQ1UKUVUFE1cKU1QAQVAMBVMAR1UxVlNfQ1VdU1dRRFhdUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D) |
+
+| Reference | Qty | Value | Footprint | Datasheet |
+| :--- | :---: | :--- | :--- | :--- |
+| C1, C10 | 2 | 1uF | `0805` | — |
+| C2, C3, C4, C5, C6, C7, C8, C9, C11, C12, C17, C18, C19, C20 | 14 | 0.1uF | `0805` | — |
+| C13 | 1 | 2.2uF | `0805` | — |
+| C14 | 1 | 10uF | `0805` | — |
+| C15, C16 | 2 | 33pF | `0805` | — |
+| C21 | 1 | 4.7uF | `0805` | — |
+| CR1 | 1 | ESD2CAN24DBZRQ1 | `SOT-23` | ESD2CAN24DBZRQ1 |
+| D1, D2 | 2 | LED | `0805` | — |
+| J1 | 1 | USB_C_Receptacle_USB2.0_14P | `USB-C (14-Pin)` | [Link](https://usb.org) |
+| J2, J3 | 2 | Conn_01x20 | `PinHeader 1x20 (2.54mm)` | — |
+| J4 | 1 | Conn_01x03 | `PinHeader 1x03 (2.54mm)` | — |
+| J5 | 1 | Screw_Terminal_01x03 | `ScrewTerminal 1x03 (5.08mm)` | — |
+| R1, R2 | 2 | 5.1k | `0805` | — |
+| R3, R4 | 2 | 27 | `0805` | — |
+| R5, R6, R9, R10 | 4 | 1k | `0805` | — |
+| R7, R8 | 2 | 10k | `0805` | — |
+| SW1, SW2 | 2 | SW_Push | `SMD Tactile (Alps SKRK)` | — |
+| U1 | 1 | RP2040 | `QFN-56 (7x7mm)` | [Link](https://raspberrypi.com) |
+| U2 | 1 | MCP1700x-330xxTT | `SOT-23` | [Link](http://microchip.com) |
+| U4 | 1 | W25Q16JVSNIQ | `SOIC-8` | [Link](https://winbond.com) |
+| U5 | 1 | TCAN1051HGVDRQ1 | `SOIC-8` | [Link](https://ti.com) |
+| Y1 | 1 | 12 MHz | `SMD 3225 (4-Pin)` | — |
+
 | PCB | 5 | JLCPCB | | $4.10 | [Link](https://jlcpcb.com/) |
 | Estimated total shipping | 1 | | | $15.37 | |
 | TOTAL  |  | | | $34.40 | |
